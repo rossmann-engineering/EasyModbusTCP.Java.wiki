@@ -77,7 +77,7 @@ Gets notified if Coils has changed
 Gets notified if Holding Registers has changed
 
 <b>void setNotifyNumberOfConnectedClientsChanged(INumberOfConnectedClientsChangedDelegator value)</b><br>
-Gets notifies if Number of connected clients has been changed
+Gets notified if Number of connected clients has been changed
 
 <b>void setNotifyLogDataChanged(ILogDataChangedDelegator value)</b><br>
-Gets notofied if Log data has been chenged
+Gets notified if Log data has been changed
