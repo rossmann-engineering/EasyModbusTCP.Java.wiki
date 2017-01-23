@@ -1,6 +1,6 @@
 Welcome to the EasyModbusTCP Library!
 
-This is a Modbus-TCP and Modbus-UDP library (.JAR) for JAVA implementations.
+This is a Modbus-TCP, Modbus-UDP and Modbus-RTU library (.JAR) for JAVA implementations.
 
 Supports Read and Write operations.
 Float or Double values can be written or read.
@@ -19,7 +19,9 @@ Read/Write Multipe Registers (FC23)
 
 Name of Server-Class: ModbusServer
 Name of Client-Class: ModbusClient
-Name of Package: EasyModbus
+Name of package (Client): de.re.easymodbus.modbusclient
+Name of package (server): de.re.easymodbus.server
+
 
 ModbusClient Methods: [Methods ModbusClient]
 ModbusServer Methods: [Methods ModbusServer]
