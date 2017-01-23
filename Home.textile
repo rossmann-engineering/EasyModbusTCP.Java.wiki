@@ -24,7 +24,7 @@ Name of package (server): de.re.easymodbus.server
 
 
 ModbusClient Methods: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.Java/wiki/Methods-ModbusClient">[Methods ModbusClient]</a>
-ModbusServer Methods: [Methods ModbusServer]
+ModbusServer Methods: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.Java/wiki/Methods-ModbusServer">[Methods ModbusServer]</a>
 ModbusServer Interfaces: [Interfaces ModbusServer]
 
 Code Example ModbusTCP Server: [Code Example Modbus Server]
